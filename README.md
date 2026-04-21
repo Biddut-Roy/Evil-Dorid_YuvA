@@ -1,226 +1,224 @@
-# Evil-Droid Framework v0.4 -
+# Evil-Droid Framework v1.0
 
-## 🔒 Legal Disclaimer
+## ðŸ”’ Legal Disclaimer
 
 The author and contributors do not hold any responsibility for the bad use of this tool. This framework is intended **ONLY FOR EDUCATIONAL PURPOSES** and authorized penetration testing. Users are solely responsible for compliance with applicable laws and regulations.
 
-## 📋 Description
+---
 
-Evil-Droid is an advanced framework designed to create, generate, and embed APK payloads for Android penetration testing. This enhanced version (v1.0) includes improved dependency management, better error handling, enhanced AV evasion techniques, and robust APK signing capabilities.
+## ðŸ“‹ Description
 
-## ✨ New Features in v1.0
+Evil-Droid is an advanced framework designed to create, generate, and embed APK payloads for Android penetration testing. This version (v1.0) includes **Cloud/SSH/Server Support**, improved dependency management, better error handling, enhanced AV evasion techniques, and robust APK signing capabilities.
 
-- **Enhanced Dependency Management**: Automatic installation with fallback packages
-- **Improved APK Signing**: Modern apksigner integration with debug keystore generation
-- **Better Error Handling**: Comprehensive error checking and graceful exits
-- **AV Evasion Enhancements**: Advanced payload obfuscation techniques
-- **Robust Package Detection**: Improved original APK analysis and injection
-- **Service Management**: Automatic Apache2 and PostgreSQL service handling
-- **Progress Indicators**: Visual feedback for all operations
-- **Enhanced Cleanup**: Thorough temporary file management
+---
 
-## 🛠️ Dependencies
+## âœ¨ Features in v1.0
 
-### Core Requirements
+| Feature                          | Description                        |
+| -------------------------------- | ---------------------------------- |
+| ðŸ–¥ï¸ **Cloud/SSH Support**     | Works on all servers without GUI   |
+| âŒ¨ï¸ **Text-Based Menu**        | No zenity/GUI required             |
+| ðŸ”§ **Auto Dependencies**       | Missing tools auto-install         |
+| ðŸ”„ **Fallback Mode**           | Works when xterm unavailable       |
+| ðŸ›¡ï¸ **Better Error Handling** | Graceful exits and recovery        |
+| ðŸ“ **Progress Indicators**      | Visual feedback for all operations |
 
-1. **metasploit-framework** - Payload generation engine
-2. **xterm** - Terminal emulator for operations
-3. **zenity** - GUI dialog interface
-4. **aapt** - Android Asset Packaging Tool
-5. **apktool** - APK reverse engineering tool
-6. **zipalign** - APK optimization tool
+---
 
-### Enhanced Dependencies (v1.0)
+## ðŸ› ï¸ Dependencies
 
-7. **apksigner** - Modern APK signing tool
-8. **keytool** - Java keystore management (JDK)
-9. **wget** - Website cloning utility
-10. **curl** - HTTP client for downloads
-11. **unzip** - Archive extraction utility
+### Auto-Install (No Manual Setup Required)
 
-### Alternative Packages Supported
+The script will automatically detect and install missing dependencies:
 
-- `android-sdk-platform-tools-common`, `android-framework-res` (for aapt)
-- `android-sdk-build-tools` (for zipalign/apksigner)
-- `default-jdk`, `openjdk-11-jdk`, `openjdk-8-jdk` (for keytool)
+- **metasploit-framework** - Payload generation engine
+- **msfvenom** - Metasploit payload generator
+- **xterm** - Terminal emulator (optional)
+- **zenity** - GUI dialog (optional, fallback available)
+- **aapt** - Android Asset Packaging Tool
+- **apktool** - APK reverse engineering tool
+- **zipalign** - APK optimization tool
+- **apksigner** - APK signing tool
+- **keytool** - Java keystore management (JDK)
+- **java** - Java Runtime Environment
+- **wget** - Website cloning utility
+- **curl** - HTTP client
+- **unzip** - Archive extraction utility
 
-## 📥 Installation & Setup
+---
 
-### 1. Download the Framework
+## Installation & Setup
+
+### Quick Install
 
 ```bash
-git clone
+
+
+# OR clone from repo
+git clone https://github.com/Biddut-Roy/Evil-Dorid_YuvA
 cd Evil-Droid
-```
 
-### 2. Set Execution Permissions
-
-```bash
+# Set permissions
 chmod +x evil-droid
-```
 
-### 3. Run Evil-Droid Framework
-
-```bash
+# Run (MUST run as root)
 sudo ./evil-droid
 ```
 
-**Note:** Root privileges required for service management and dependency installation.
-
-## 🚀 Usage Options
-
-### Main Menu Options
-
-1. **APK MSF** - Generate standalone Metasploit payload APK
-2. **BACKDOOR APK ORIGINAL (OLD)** - Legacy embedding method
-3. **BACKDOOR APK ORIGINAL (NEW)** - Enhanced embedding with advanced injection
-4. **BYPASS AV APK (ICON CHANGE)** - AV evasion with custom icons
-5. **START LISTENER** - Launch Metasploit multi-handler
-6. **CLEAN** - Remove all generated files
-7. **QUIT** - Exit framework
-
-### Advanced Features
-
-- **Attack Vector Mode**: Website cloning with automatic APK delivery (soon)
-- **Multi-Handler Integration**: Seamless listener setup
-- **Custom Icon Support**: PNG icon replacement for stealth
-- **Payload Obfuscation**: Variable renaming and signature evasion
-
-## 🔧 Technical Enhancements (v1.0)
-
-### Dependency Management
+### Manual Dependency Install (Optional)
 
 ```bash
-# Automatic package installation with alternatives
-install_package "primary-package" "Display Name" "alternative1" "alternative2"
+sudo apt update
+sudo apt install -y metasploit-framework xterm zenity aapt apktool zipalign default-jdk wget curl unzip
 ```
 
-### APK Signing Process
+---
 
-```bash
-# Modern signing workflow
-keytool -genkey → zipalign → apksigner → verification
+## Usage
+
+### Main Menu
+
+```
+    ____             __        __
+   / __ )__  ____  / /_  ___ / /___  __
+  / __  / _ \/ _ \/ __ \/ _ \/ / __ \/ _ \
+ / /_/ /  __/  __/ /_/ /  __/ / /_/ /  __/
+/_____/\___/\___/_.___/\___/_/\____/\___/
+
+â•”â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•—
+|          Evil-Droid Framework v1.0            |
+|        Fixed For Cloud/SSH/Server            |
+â•šâ•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+
+[1] APK MSF - Create Metasploit Payload APK
+[2] BACKDOOR APK ORIGINAL - Embed in Original APK
+[3] START LISTENER - Start Metasploit Handler
+[c] CLEAN - Remove Generated Files
+[q] QUIT - Exit
 ```
 
-### Error Handling
+### How to Use
 
-- Comprehensive exit codes
-- Service cleanup on interruption
-- Graceful failure recovery
-- User-friendly error messages
+1. **Select Option** - Type number (1, 2, 3, etc.) and press Enter
+2. **Enter LHOST** - Your server IP address
+3. **Enter LPORT** - Port number (default: 4444)
+4. **Select Payload** - Choose Android payload type
+5. **Get APK** - Generated APK saved in `evilapk/` folder
 
-### AV Evasion Techniques
+---
 
-- Dynamic class/method renaming
-- Package structure obfuscation
-- Permission randomization
-- Signature scrubbing
+## ðŸ“Š Supported Payloads
 
-## 📊 Supported Payloads
+| #   | Payload                             | Description               |
+| --- | ----------------------------------- | ------------------------- |
+| 1   | `android/shell/reverse_tcp`         | Basic shell reverse TCP   |
+| 2   | `android/meterpreter/reverse_tcp`   | Meterpreter reverse TCP   |
+| 3   | `android/meterpreter/reverse_http`  | Meterpreter reverse HTTP  |
+| 4   | `android/meterpreter/reverse_https` | Meterpreter reverse HTTPS |
 
-- `android/shell/reverse_tcp`
-- `android/shell/reverse_http`
-- `android/shell/reverse_https`
-- `android/meterpreter/reverse_tcp`
-- `android/meterpreter/reverse_http`
-- `android/meterpreter/reverse_https`
-- `android/meterpreter_reverse_tcp`
-- `android/meterpreter_reverse_http`
-- `android/meterpreter_reverse_https`
+---
 
-## 🎯 Use Cases
+## Use Cases
 
-- **Penetration Testing**: Authorized Android security assessments
-- **Red Team Operations**: Social engineering campaigns
-- **Security Research**: Malware analysis and defense testing
-- **Educational Purposes**: Learning Android security concepts
+- **Authorized Penetration Testing** - With proper permission
+- **Educational Research** - Learning Android security
+- **Security Awareness Training** - Demonstrate vulnerabilities
+- **Red Team Operations** - With authorization
 
-## 🔍 System Requirements
+---
 
-- **Operating System**: Linux (Ubuntu/Debian/Kali recommended)
-- **Architecture**: x86_64
-- **Memory**: Minimum 2GB RAM
-- **Storage**: 5GB free space
-- **Network**: Internet connection for dependencies
-- **Privileges**: Root access required
+## âš ï¸ Ethical Usage
 
-## 🐛 Troubleshooting
+### DO USE FOR:
+
+- Authorized security testing
+- Educational purposes
+- Your own devices
+- Penetration testing labs
+
+### DO NOT USE FOR:
+
+- Unauthorized access
+- Malicious activities
+- Privacy violations
+- Illegal purposes
+
+---
+
+## ðŸ› Troubleshooting
 
 ### Common Issues
 
-1. **Java not found**: Install JDK (`apt install default-jdk`)
-2. **Apktool errors**: Update to latest version
-3. **Signing failures**: Check keystore permissions
-4. **Build failures**: Verify APK format and permissions
+| Issue                 | Solution                          |
+| --------------------- | --------------------------------- |
+| "You must be root"    | Run with `sudo`                   |
+| "Command not found"   | Script auto-installs dependencies |
+| "Connection failed"   | Check LHOST/LPORT settings        |
+| "Port already in use" | Use different LPORT               |
 
 ### Debug Mode
 
 ```bash
-# Run with verbose output
-export EVIL_DROID_DEBUG=1
-./evil-droid
+bash -x ./evil-droid 2>&1 | head -50
 ```
-
-## 📜 Changelog
-
-### Version 1.0 (Enhanced - Current)
-
-- ✅ Enhanced dependency management with automatic installation
-- ✅ Modern APK signing with apksigner integration
-- ✅ Improved error handling and service management
-- ✅ Advanced AV evasion techniques
-- ✅ Better progress indicators and user feedback
-- ✅ Comprehensive cleanup functionality
-- ✅ Enhanced payload obfuscation methods
-
-### Version 0.3 (Previous)
-
-- Install zipalign dependency
-- Detect errors and terminate services with exit mode
-- Fix section bypass AV + change icon APK
-- Add new method backdoor + autodetect Smali
-- Fix apktool build packages APK
-- Adding mode running payload in the background
-
-## 👥 Credits & Contributors
-
-### Original Author
-
-- **Mascerano Bachir** - Original developer and framework creator
-
-### Enhanced Version (v0.4)
-
-- **Tech Sky - Security Research Team** - Framework enhancements and improvements
-
-## 📄 License
-
-This is an open-source tool. If you modify or add features, please contribute back to the community.
-
-## ⚠️ Ethical Usage
-
-This framework is designed for:
-
-- ✅ Authorized penetration testing
-- ✅ Educational research
-- ✅ Security awareness training
-- ✅ Red team exercises with proper authorization
-
-**DO NOT USE FOR:**
-
-- ❌ Unauthorized access to devices
-- ❌ Malicious activities
-- ❌ Privacy violations
-- ❌ Illegal purposes
-
-## 🤝 Contributing
-
-We welcome contributions! Please:
-
-1. Fork the repository
-2. Create a feature branch
-3. Submit a pull request with detailed description
-4. Follow coding standards and include documentation
 
 ---
 
-**Remember**: Use this tool responsibly and only on systems you own or have explicit permission to test.
+## ðŸ”§ Technical Details
+
+### APK Signing Process
+
+```
+1. Generate Payload (msfvenom)
+2. Decompile (apktool)
+3. Obfuscate (variable renaming)
+4. Rebuild (apktool)
+5. Align (zipalign)
+6. Sign (apksigner)
+7. Verify (apksigner)
+```
+
+### Output Location
+
+All generated APKs are saved to:
+
+```
+./evilapk/
+```
+
+---
+
+## Changelog
+
+### Version 1.0 (Current)
+
+- Cloud/SSH/Server Support
+- Text-based menu (no GUI required)
+- Auto dependency installation
+- zenity fallback mode
+- xterm fallback mode
+- Better error handling
+- Fixed exit issues
+
+### Version 0.4 (Previous)
+
+- Enhanced dependency management
+- Modern APK signing
+- AV evasion techniques
+
+---
+
+## Credits
+
+- **Original Author**: Biddut Roy
+- **Enhanced By**: YuvA
+
+---
+
+## ðŸ“„ License
+
+This is an open-source tool. For educational purposes only.
+
+---
+
+**Remember**: Always use responsibly and only on systems you own or have explicit permission to test.
