@@ -12,20 +12,20 @@ Evil-Droid is an advanced framework designed to create, generate, and embed APK 
 
 ---
 
-## âœ¨ Features in v1.0
+** Features in v1.0
 
 | Feature                          | Description                        |
 | -------------------------------- | ---------------------------------- |
-| ðŸ–¥ï¸ **Cloud/SSH Support**     | Works on all servers without GUI   |
-| âŒ¨ï¸ **Text-Based Menu**        | No zenity/GUI required             |
-| ðŸ”§ **Auto Dependencies**       | Missing tools auto-install         |
-| ðŸ”„ **Fallback Mode**           | Works when xterm unavailable       |
-| ðŸ›¡ï¸ **Better Error Handling** | Graceful exits and recovery        |
-| ðŸ“ **Progress Indicators**      | Visual feedback for all operations |
+| **Cloud/SSH Support**            | Works on all servers without GUI   |
+| **Text-Based Menu**              | No zenity/GUI required             |
+| **Auto Dependencies**            | Missing tools auto-install         |
+| **Fallback Mode**                | Works when xterm unavailable       |
+| **Better Error Handling**        | Graceful exits and recovery        |
+| **Progress Indicators**          | Visual feedback for all operations |
 
 ---
 
-## ðŸ› ï¸ Dependencies
+## V› ï¸ Dependencies
 
 ### Auto-Install (No Manual Setup Required)
 
@@ -56,7 +56,7 @@ The script will automatically detect and install missing dependencies:
 
 # OR clone from repo
 git clone https://github.com/Biddut-Roy/Evil-Dorid_YuvA
-cd Evil-Droid
+cd Evil-Dorid_YuvA
 
 # Set permissions
 chmod +x evil-droid
